@@ -1,0 +1,1 @@
+Denne vejledning er til installation af kvitteringsprinter på SnedsoftPOS.
