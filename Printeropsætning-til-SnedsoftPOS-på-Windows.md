@@ -34,6 +34,7 @@ Guidet er lavet med Windows 7, men burde virke med alle version af Windows.
 10. I den fremkommende terminal skrives følgende:
 '''
 net use lpt5: 
+'''
 
 ![](https://github.com/kjo-snedsoft/SnedsoftPOS-Pub/blob/82d7acc8f26981fcb8cf57b2b4afc2463323b6d8/Images/Manual-PrintSetup/10.%20Net%20use%20command%20ADD.png)
 
