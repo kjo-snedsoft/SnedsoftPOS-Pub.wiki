@@ -31,18 +31,23 @@ Guidet er lavet med Windows 7, men burde virke med alle version af Windows.
 9. Start herefter CMD ved at trykke på start-knappen og skrive "cmd" i søgelinjen:
 ![](https://github.com/kjo-snedsoft/SnedsoftPOS-Pub/blob/82d7acc8f26981fcb8cf57b2b4afc2463323b6d8/Images/Manual-PrintSetup/9.%20Start%20CMD.png)
 
-10. I den fremkommende terminal skrives følgende:
+10. I den fremkommende terminal skrives følgende, efterfulgt af tryk på Enter-knappen:
 ```
-net use lpt5: 
+net use lpt5: \\localhost\PosPrinter persistent:yes
 ```
 
 ![](https://github.com/kjo-snedsoft/SnedsoftPOS-Pub/blob/82d7acc8f26981fcb8cf57b2b4afc2463323b6d8/Images/Manual-PrintSetup/10.%20Net%20use%20command%20ADD.png)
 
-11. Test 11
-
+11. Herefter kan oprettelsen af forbindelsen mellem printeren og porten LPT5, ses ved at skrive følgende komando i terminalen:
+```
+net use
+```
 ![](https://github.com/kjo-snedsoft/SnedsoftPOS-Pub/blob/82d7acc8f26981fcb8cf57b2b4afc2463323b6d8/Images/Manual-PrintSetup/11.%20Net%20use.png)
 
 
-12. Test 12
-
+12. Herefter skal printeren blot sættes op i POS-systemet med følgende opsætning:
+> Printer 1: epson
+> Mode: file
+> Port: lpt5
+Husk at gemme opsætning
 ![](https://github.com/kjo-snedsoft/SnedsoftPOS-Pub/blob/82d7acc8f26981fcb8cf57b2b4afc2463323b6d8/Images/Manual-PrintSetup/12.%20Add%20printer%20POS.png)
